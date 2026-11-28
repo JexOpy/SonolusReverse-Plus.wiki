@@ -1,8 +1,4 @@
-# Custom Themes Guide
-
 SonolusReverse-Plus lets you create and import custom **color themes** for Sonolus using simple `.json` files — no account or VIP required.
-
----
 
 ## JSON Schema
 
@@ -28,8 +24,6 @@ Every custom theme is a `.json` file with the following structure:
     }
 }
 ```
-
----
 
 ## Field Reference
 
@@ -60,8 +54,6 @@ All color values must be valid Unity HTML HEX color strings (`#RRGGBB` or `#RRGG
 | `ButtonPressed` | Pressed button background color. |
 | `ButtonDisabled` | Disabled button background color. |
 
----
-
 ## How to Install & Use
 
 ### Method 1: Import In-Game (Recommended)
@@ -79,8 +71,6 @@ Copy your `.json` theme file directly into the `CustomThemes/` folder shown in t
 - **iOS**: `<App Documents>/SonolusReverse/CustomThemes/`
 
 Then restart Sonolus (or tap **Refresh** in Settings) and select your theme.
-
----
 
 ## Troubleshooting
 
