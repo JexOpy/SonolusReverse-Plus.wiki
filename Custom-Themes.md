@@ -60,8 +60,8 @@ All color values must be valid Unity HTML HEX color strings (`#RRGGBB` or `#RRGG
 
 1. Save your theme file with a `.json` extension on your device.
 2. Open **Sonolus → Settings → SonolusReverse** tab.
-3. Under **Theme** (*Chủ đề tùy chỉnh*), tap **Import** (*Nhập*) and pick your `.json` file.
-4. Tap **Select** (*Chọn*) and pick your imported theme from the list.
+3. Under **Theme**, tap **Import** and pick your `.json` file.
+4. Tap **Select** and pick your imported theme from the list.
 
 ### Method 2: Manual File Placement
 
